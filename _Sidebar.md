@@ -1,7 +1,9 @@
-- [Home](https://github.com/RHEAGROUP/DEH-CATIA/wiki)
-- Getting started 
-  - [Installation](https://github.com/RHEAGROUP/DEH-CATIA/wiki#getting-started)
-  - [Setup](https://github.com/RHEAGROUP/DEH-CATIA/wiki/Operational-constraints#start-up)
-- [Operational-constraints](https://github.com/RHEAGROUP/DEH-CATIA/wiki/Operational-constraints)
-- [Operations-Manual](https://github.com/RHEAGROUP/DEH-CATIA/wiki/Operations-Manual)
-- [Reference-Manual](https://github.com/RHEAGROUP/DEH-CATIA/wiki/Reference-Manual)
+1. [[Purpose|Home]]
+2. [[Structure and Architecture]]
+3. [[How it works]]
+4. [[Related Software]]
+5. [[Considerations]]
+6. [[Testing and Debugging]]
+7. [[Build and Release]]
+8. [[Getting Started]]
+9. [[Contributing and Licensing]]
