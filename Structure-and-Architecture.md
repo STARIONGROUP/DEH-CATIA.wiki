@@ -19,7 +19,7 @@ Advanced UI to allow a user to visualize and navigate/browse the content of the 
 
 Every E-TM-10-25 Iteration can store an ExternalIdentifierMap per DST that it interacts with. Each map contains the reference to the tool, version and the DST model. Furthermore, it has a set of 0 to many IdCorrespondence elements, each creating a link between any E-TM-10-25 Thing in that Iteration and a string reference to the any sort of identification of the externally mapped element. After the first exchange when the mapping was established during operation of the DST adapter, this mapping can be saved to the hub. Upon every consequent exchange, the adapter can check whether previously established mappings exist, and if they do, use them. If any mapping change due to the user’s action, they will be updated. These concepts establish the mechanism of instance mapping.
 
-Catia allows for runtime interaction with the adapter through the Catia libraries. The adapter is a plugin adapter written in C# 8.0. User interface elements will be written in XAML in accordance with Windows Presentation Foundation (WPF) guidelines. It relies on an instance of Catia running. Conceptual mapping is established inside the MappingRules component of the adapter itself. This provides the lookup mechanism of which E-TM-10-25 concept maps to the DST concept and vice versa, as well as how their properties are exchanged.
+The adapter is a plugin adapter written in C# 8.0. User interface elements will be written in XAML in accordance with Windows Presentation Foundation (WPF) guidelines. The Catia v5 adapter is stand-alone application, so no installation of the software itself is required. It is sufficient to run the executable “DEHCatia.exe” to get the adapter running. The software runs on windows system and on both 32bits and 64bits platform.  Conceptual mapping is established inside the MappingRules component of the adapter itself. This provides the lookup mechanism of which E-TM-10-25 concept maps to the DST concept and vice versa, as well as how their properties are exchanged.
 
 ![Catia](https://user-images.githubusercontent.com/77613005/219045777-a365d7ea-d316-463c-96a2-ab33032d864e.jpg)
 
@@ -40,3 +40,5 @@ The interaction with CATIA will be achieved in the following manner:
 Component Object Model (COM) Interop - Also known as CATIA Automation, using assemblies supplied with an installation of CATIA, it is possible for an application that is built in a language that understands COM, to bind to a running instance of CATIA and execute functions in the modelling kernel. 
 
 The libraries will be directly referenced in the solution and make explicit calls through the DstController component. 
+
+The Catia v5 adapter requires that the [Microsoft .NET Framework 4.7.2 runtime](https://dotnet.microsoft.com/download/dotnet-framework/net472) is installed to run. Which is usually the case by default if you are running an up-to-date version of Windows 10. 
